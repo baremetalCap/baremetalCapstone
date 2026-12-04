@@ -1,0 +1,2219 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<title>synthesis Report</title>
+<style type="text/css">
+body { font-family: Verdana, Arial, sans-serif; font-size: 12px; }
+div#main_wrapper{ width: 100%; }
+div#content { margin-left: 350px; margin-right: 30px; }
+div#catalog_wrapper {position: fixed; top: 30px; width: 350px; float: left; }
+div#catalog ul { list-style-type: none; }
+div#catalog li { text-align: left; list-style-type:circle; color: #0084ff; margin-top: 3px; margin-bottom: 3px; }
+div#catalog a { display:inline-block; text-decoration: none; color: #0084ff; font-weight: bold; padding: 3px; }
+div#catalog a:visited { color: #0084ff; }
+div#catalog a:hover { color: #fff; background: #0084ff; }
+hr { margin-top: 30px; margin-bottom: 30px; }
+h1, h3 { text-align: center; }
+h1 {margin-top: 50px; }
+table, th, td { border: 1px solid #aaa; }
+table { border-collapse:collapse; margin-top: 10px; margin-bottom: 20px; width: 100%; }
+th, td { padding: 5px 5px 5px 5px; }
+th { color: #fff; font-weight: bold; background-color: #0084ff; }
+table.summary_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.detail_table td.label { min-width: 100px; width: 8%;}
+</style>
+</head>
+<body>
+<div id="main_wrapper">
+<div id="catalog_wrapper">
+<div id="catalog">
+<ul>
+<li><a href="#about" style=" font-size: 16px;">Synthesis Messages</a></li>
+<li><a href="#summary" style=" font-size: 16px;">Synthesis Details</a></li>
+<li><a href="#resource" style=" font-size: 16px;">Resource</a>
+<ul>
+<li><a href="#usage" style=" font-size: 14px;">Resource Usage Summary</a></li>
+<li><a href="#utilization" style=" font-size: 14px;">Resource Utilization Summary</a></li>
+</ul>
+</li>
+<li><a href="#timing" style=" font-size: 16px;">Timing</a>
+<ul>
+<li><a href="#clock" style=" font-size: 14px;">Clock Summary</a></li>
+<li><a href="#performance" style=" font-size: 14px;">Max Frequency Summary</a></li>
+<li><a href="#detail timing" style=" font-size: 14px;">Detail Timing Paths Informations</a></li>
+</ul>
+</li>
+</ul>
+</div><!-- catalog -->
+</div><!-- catalog_wrapper -->
+<div id="content">
+<h1><a name="about">Synthesis Messages</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Report Title</td>
+<td>GowinSynthesis Report</td>
+</tr>
+<tr>
+<td class="label">Design File</td>
+<td>C:\Users\lenovo\Desktop\capstone\baremetal_project\src\alu.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\framebuffer.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\ram32k.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_core.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_cpu.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_top.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_rx.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_tx.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\telemetry.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\loader.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\video.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\hdmi_phy.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\tmds_encoder.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\flight_recorder.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\key_fifo.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\font8x16.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\textbuf.v<br>
+C:\Users\lenovo\Desktop\capstone\baremetal_project\src\pc_sampler.v<br>
+</td>
+</tr>
+<tr>
+<td class="label">GowinSynthesis Constraints File</td>
+<td>---</td>
+</tr>
+<tr>
+<td class="label">Tool Version</td>
+<td>V1.9.11.03 Education</td>
+</tr>
+<tr>
+<td class="label">Part Number</td>
+<td>GW2A-LV18PG256C8/I7</td>
+</tr>
+<tr>
+<td class="label">Device</td>
+<td>GW2A-18</td>
+</tr>
+<tr>
+<td class="label">Device Version</td>
+<td>C</td>
+</tr>
+<tr>
+<td class="label">Created Time</td>
+<td>Thu Dec  3 16:55:06 2026
+</td>
+</tr>
+<tr>
+<td class="label">Legal Announcement</td>
+<td>Copyright (C)2014-2025 Gowin Semiconductor Corporation. ALL rights reserved.</td>
+</tr>
+</table>
+<h1><a name="summary">Synthesis Details</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Top Level Module</td>
+<td>top</td>
+</tr>
+<tr>
+<td class="label">Synthesis Process</td>
+<td>Running parser:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 0.562s, Elapsed time = 0h 0m 0.557s, Peak memory usage = 561.918MB<br/>Running netlist conversion:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s, Peak memory usage = 0MB<br/>Running device independent optimization:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 0: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 1: CPU time = 0h 0m 0.218s, Elapsed time = 0h 0m 0.211s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 2: CPU time = 0h 0m 0.859s, Elapsed time = 0h 0m 0.881s, Peak memory usage = 561.918MB<br/>Running inference:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 0: CPU time = 0h 0m 0.328s, Elapsed time = 0h 0m 0.326s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 1: CPU time = 0h 0m 0.031s, Elapsed time = 0h 0m 0.032s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 2: CPU time = 0h 0m 0.015s, Elapsed time = 0h 0m 0.021s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 3: CPU time = 0h 0m 0.031s, Elapsed time = 0h 0m 0.025s, Peak memory usage = 561.918MB<br/>Running technical mapping:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 0: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 1: CPU time = 0h 0m 0.078s, Elapsed time = 0h 0m 0.077s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 2: CPU time = 0h 0m 0.281s, Elapsed time = 0h 0m 0.286s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 3: CPU time = 0h 0m 35s, Elapsed time = 0h 0m 35s, Peak memory usage = 561.918MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 4: CPU time = 0h 0m 0.375s, Elapsed time = 0h 0m 0.439s, Peak memory usage = 561.918MB<br/>Generate output files:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 0.343s, Elapsed time = 0h 0m 0.355s, Peak memory usage = 561.918MB<br/></td>
+</tr>
+<tr>
+<td class="label">Total Time and Memory Usage</td>
+<td>CPU time = 0h 0m 40s, Elapsed time = 0h 0m 40s, Peak memory usage = 561.918MB</td>
+</tr>
+</table>
+<h1><a name="resource">Resource</a></h1>
+<h2><a name="usage">Resource Usage Summary</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label"><b>Resource</b></td>
+<td><b>Usage</b></td>
+</tr>
+<tr>
+<td class="label"><b>I/O Port </b></td>
+<td>21</td>
+</tr>
+<tr>
+<td class="label"><b>I/O Buf </b></td>
+<td>17</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspIBUF</td>
+<td>6</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspOBUF</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspTLVDS_OBUF</td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label"><b>Register </b></td>
+<td>1277</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFF</td>
+<td>19</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFE</td>
+<td>51</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFS</td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFSE</td>
+<td>34</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFR</td>
+<td>167</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFRE</td>
+<td>999</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFP</td>
+<td>3</td>
+</tr>
+<tr>
+<td class="label"><b>LUT </b></td>
+<td>4045</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT2</td>
+<td>374</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT3</td>
+<td>1259</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT4</td>
+<td>2412</td>
+</tr>
+<tr>
+<td class="label"><b>ALU </b></td>
+<td>446</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspALU</td>
+<td>446</td>
+</tr>
+<tr>
+<td class="label"><b>SSRAM </b></td>
+<td>11</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspRAM16S4</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspRAM16SDP4</td>
+<td>10</td>
+</tr>
+<tr>
+<td class="label"><b>INV </b></td>
+<td>26</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspINV</td>
+<td>26</td>
+</tr>
+<tr>
+<td class="label"><b>IOLOGIC </b></td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspOSER10</td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label"><b>DSP </b></td>
+<td></td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspMULT18X18</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label"><b>BSRAM </b></td>
+<td>44</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspSP</td>
+<td>32</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspSDPX9B</td>
+<td>2</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDPB</td>
+<td>10</td>
+</tr>
+<tr>
+<td class="label"><b>CLOCK </b></td>
+<td>2</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspCLKDIV</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbsprPLL</td>
+<td>1</td>
+</tr>
+</table>
+<h2><a name="utilization">Resource Utilization Summary</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label"><b>Resource</b></td>
+<td><b>Usage</b></td>
+<td><b>Utilization</b></td>
+</tr>
+<tr>
+<td class="label">Logic</td>
+<td>4583(4071 LUT, 446 ALU, 11 RAM16) / 20736</td>
+<td>23%</td>
+</tr>
+<tr>
+<td class="label">Register</td>
+<td>1277 / 16173</td>
+<td>8%</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp--Register as Latch</td>
+<td>0 / 16173</td>
+<td>0%</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp--Register as FF</td>
+<td>1277 / 16173</td>
+<td>8%</td>
+</tr>
+<tr>
+<td class="label">BSRAM</td>
+<td>44 / 46</td>
+<td>96%</td>
+</tr>
+</table>
+<h1><a name="timing">Timing</a></h1>
+<h2><a name="clock">Clock Summary:</a></h2>
+<table class="summary_table">
+<tr>
+<th>NO.</th>
+<th>Clock Name</th>
+<th>Type</th>
+<th>Period</th>
+<th>Frequency(MHz)</th>
+<th>Rise</th>
+<th>Fall</th>
+<th>Source</th>
+<th>Master</th>
+<th>Object</th>
+</tr>
+<tr>
+<td>1</td>
+<td>clk</td>
+<td>Base</td>
+<td>37.037</td>
+<td>27.000</td>
+<td>0.000</td>
+<td>18.519</td>
+<td> </td>
+<td> </td>
+<td>clk_ibuf/I </td>
+</tr>
+<tr>
+<td>2</td>
+<td>u_phy/u_pll/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>7.937</td>
+<td>126.000</td>
+<td>0.000</td>
+<td>3.968</td>
+<td>clk_ibuf/I</td>
+<td>clk</td>
+<td>u_phy/u_pll/CLKOUT </td>
+</tr>
+<tr>
+<td>3</td>
+<td>u_phy/u_pll/CLKOUTP.default_gen_clk</td>
+<td>Generated</td>
+<td>7.937</td>
+<td>126.000</td>
+<td>0.000</td>
+<td>3.968</td>
+<td>clk_ibuf/I</td>
+<td>clk</td>
+<td>u_phy/u_pll/CLKOUTP </td>
+</tr>
+<tr>
+<td>4</td>
+<td>u_phy/u_pll/CLKOUTD.default_gen_clk</td>
+<td>Generated</td>
+<td>15.873</td>
+<td>63.000</td>
+<td>0.000</td>
+<td>7.937</td>
+<td>clk_ibuf/I</td>
+<td>clk</td>
+<td>u_phy/u_pll/CLKOUTD </td>
+</tr>
+<tr>
+<td>5</td>
+<td>u_phy/u_pll/CLKOUTD3.default_gen_clk</td>
+<td>Generated</td>
+<td>23.810</td>
+<td>42.000</td>
+<td>0.000</td>
+<td>11.905</td>
+<td>clk_ibuf/I</td>
+<td>clk</td>
+<td>u_phy/u_pll/CLKOUTD3 </td>
+</tr>
+<tr>
+<td>6</td>
+<td>u_phy/u_div/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>39.683</td>
+<td>25.200</td>
+<td>0.000</td>
+<td>19.841</td>
+<td>u_phy/u_pll/CLKOUT</td>
+<td>u_phy/u_pll/CLKOUT.default_gen_clk</td>
+<td>u_phy/u_div/CLKOUT </td>
+</tr>
+</table>
+<h2><a name="performance">Max Frequency Summary:</a></h2>
+<table class="summary_table">
+<tr>
+<th>NO.</th>
+<th>Clock Name</th>
+<th>Constraint</th>
+<th>Actual Fmax</th>
+<th>Logic Level</th>
+<th>Entity</th>
+</tr>
+<tr>
+<td>1</td>
+<td>clk</td>
+<td>27.000(MHz)</td>
+<td>51.419(MHz)</td>
+<td>16</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>2</td>
+<td>u_phy/u_div/CLKOUT.default_gen_clk</td>
+<td>25.200(MHz)</td>
+<td>55.860(MHz)</td>
+<td>16</td>
+<td>TOP</td>
+</tr>
+</table>
+<h2><a name="detail timing">Detail Timing Paths Information</a></h2>
+<h3>Path&nbsp1</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>1.528</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>517.280</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>518.808</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>ftog_s1</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>fsync_0_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>u_phy/u_div/CLKOUT.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>515.873</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_phy/u_div/CLKOUT.default_gen_clk</td>
+</tr>
+<tr>
+<td>516.214</td>
+<td>0.341</td>
+<td>tCL</td>
+<td>RR</td>
+<td>101</td>
+<td>u_phy/u_div/CLKOUT</td>
+</tr>
+<tr>
+<td>516.574</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>ftog_s1/CLK</td>
+</tr>
+<tr>
+<td>516.806</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>2</td>
+<td>ftog_s1/Q</td>
+</tr>
+<tr>
+<td>517.280</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>fsync_0_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>518.518</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>518.518</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>518.518</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>518.878</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>fsync_0_s0/CLK</td>
+</tr>
+<tr>
+<td>518.844</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>fsync_0_s0</td>
+</tr>
+<tr>
+<td>518.809</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>fsync_0_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.341</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>2.645</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.474, 67.139%; tC2Q: 0.232, 32.861%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp2</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>17.589</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>19.773</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>37.362</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_core/u_cpu/R[7]_7_s1</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_core/u_cpu/FLAGS_3_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>0.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/R[7]_7_s1/CLK</td>
+</tr>
+<tr>
+<td>0.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>5</td>
+<td>u_core/u_cpu/R[7]_7_s1/Q</td>
+</tr>
+<tr>
+<td>1.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/I1</td>
+</tr>
+<tr>
+<td>1.621</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/F</td>
+</tr>
+<tr>
+<td>2.095</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/I1</td>
+</tr>
+<tr>
+<td>2.198</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/O</td>
+</tr>
+<tr>
+<td>2.672</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s13/I1</td>
+</tr>
+<tr>
+<td>2.775</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/rC_7_s13/O</td>
+</tr>
+<tr>
+<td>3.249</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/I0</td>
+</tr>
+<tr>
+<td>3.766</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/F</td>
+</tr>
+<tr>
+<td>4.240</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s1/I1</td>
+</tr>
+<tr>
+<td>4.795</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s1/F</td>
+</tr>
+<tr>
+<td>5.269</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s0/I0</td>
+</tr>
+<tr>
+<td>5.786</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s0/F</td>
+</tr>
+<tr>
+<td>6.260</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>54</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/B[7]</td>
+</tr>
+<tr>
+<td>9.900</td>
+<td>3.640</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/DOUT[9]</td>
+</tr>
+<tr>
+<td>10.374</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s130/I1</td>
+</tr>
+<tr>
+<td>10.929</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s130/F</td>
+</tr>
+<tr>
+<td>11.403</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s118/I3</td>
+</tr>
+<tr>
+<td>11.774</td>
+<td>0.371</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s118/F</td>
+</tr>
+<tr>
+<td>12.248</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s101/I0</td>
+</tr>
+<tr>
+<td>12.765</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s101/F</td>
+</tr>
+<tr>
+<td>13.239</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s83/I2</td>
+</tr>
+<tr>
+<td>13.692</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s83/F</td>
+</tr>
+<tr>
+<td>14.166</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s71/I3</td>
+</tr>
+<tr>
+<td>14.537</td>
+<td>0.371</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s71/F</td>
+</tr>
+<tr>
+<td>15.011</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s58/I3</td>
+</tr>
+<tr>
+<td>15.382</td>
+<td>0.371</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/n9133_s58/F</td>
+</tr>
+<tr>
+<td>15.856</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s63/I3</td>
+</tr>
+<tr>
+<td>16.227</td>
+<td>0.371</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s63/F</td>
+</tr>
+<tr>
+<td>16.701</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s55/I0</td>
+</tr>
+<tr>
+<td>17.218</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s55/F</td>
+</tr>
+<tr>
+<td>17.692</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s162/I2</td>
+</tr>
+<tr>
+<td>18.145</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s162/F</td>
+</tr>
+<tr>
+<td>18.619</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s160/I0</td>
+</tr>
+<tr>
+<td>18.722</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s160/O</td>
+</tr>
+<tr>
+<td>19.196</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s49/I0</td>
+</tr>
+<tr>
+<td>19.299</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9133_s49/O</td>
+</tr>
+<tr>
+<td>19.773</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/FLAGS_3_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>37.397</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/FLAGS_3_s1/CLK</td>
+</tr>
+<tr>
+<td>37.362</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_core/u_cpu/FLAGS_3_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>37.037</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>16</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 10.175, 52.413%; route: 9.006, 46.392%; tC2Q: 0.232, 1.195%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp3</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>19.316</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>18.046</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>37.362</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_core/u_cpu/R[7]_7_s1</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_core/u_cpu/R[1]_4_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>0.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/R[7]_7_s1/CLK</td>
+</tr>
+<tr>
+<td>0.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>5</td>
+<td>u_core/u_cpu/R[7]_7_s1/Q</td>
+</tr>
+<tr>
+<td>1.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/I1</td>
+</tr>
+<tr>
+<td>1.621</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/F</td>
+</tr>
+<tr>
+<td>2.095</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/I1</td>
+</tr>
+<tr>
+<td>2.198</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/O</td>
+</tr>
+<tr>
+<td>2.672</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s13/I1</td>
+</tr>
+<tr>
+<td>2.775</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/rC_7_s13/O</td>
+</tr>
+<tr>
+<td>3.249</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/I0</td>
+</tr>
+<tr>
+<td>3.766</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/F</td>
+</tr>
+<tr>
+<td>4.240</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s1/I1</td>
+</tr>
+<tr>
+<td>4.795</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s1/F</td>
+</tr>
+<tr>
+<td>5.269</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s0/I0</td>
+</tr>
+<tr>
+<td>5.786</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s0/F</td>
+</tr>
+<tr>
+<td>6.260</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>54</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/B[7]</td>
+</tr>
+<tr>
+<td>9.900</td>
+<td>3.640</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/DOUT[4]</td>
+</tr>
+<tr>
+<td>10.374</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s73/I0</td>
+</tr>
+<tr>
+<td>10.891</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s73/F</td>
+</tr>
+<tr>
+<td>11.365</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s61/I2</td>
+</tr>
+<tr>
+<td>11.818</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/n9128_s61/F</td>
+</tr>
+<tr>
+<td>12.292</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s56/I2</td>
+</tr>
+<tr>
+<td>12.745</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s56/F</td>
+</tr>
+<tr>
+<td>13.219</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s53/I2</td>
+</tr>
+<tr>
+<td>13.672</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s53/F</td>
+</tr>
+<tr>
+<td>14.146</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s82/I0</td>
+</tr>
+<tr>
+<td>14.663</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s82/F</td>
+</tr>
+<tr>
+<td>15.137</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9128_s49/I0</td>
+</tr>
+<tr>
+<td>15.654</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/n9128_s49/F</td>
+</tr>
+<tr>
+<td>16.128</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9032_s54/I0</td>
+</tr>
+<tr>
+<td>16.645</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9032_s54/F</td>
+</tr>
+<tr>
+<td>17.119</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9032_s53/I2</td>
+</tr>
+<tr>
+<td>17.572</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9032_s53/F</td>
+</tr>
+<tr>
+<td>18.046</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/R[1]_4_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>37.397</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/R[1]_4_s1/CLK</td>
+</tr>
+<tr>
+<td>37.362</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_core/u_cpu/R[1]_4_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>37.037</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>14</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 9.870, 55.807%; route: 7.584, 42.881%; tC2Q: 0.232, 1.312%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp4</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>19.963</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>17.399</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>37.362</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_core/u_cpu/R[7]_7_s1</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_core/u_cpu/R[7]_3_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>0.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/R[7]_7_s1/CLK</td>
+</tr>
+<tr>
+<td>0.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>5</td>
+<td>u_core/u_cpu/R[7]_7_s1/Q</td>
+</tr>
+<tr>
+<td>1.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/I1</td>
+</tr>
+<tr>
+<td>1.621</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/F</td>
+</tr>
+<tr>
+<td>2.095</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/I1</td>
+</tr>
+<tr>
+<td>2.198</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/O</td>
+</tr>
+<tr>
+<td>2.672</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s13/I1</td>
+</tr>
+<tr>
+<td>2.775</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/rC_7_s13/O</td>
+</tr>
+<tr>
+<td>3.249</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/I0</td>
+</tr>
+<tr>
+<td>3.766</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/F</td>
+</tr>
+<tr>
+<td>4.240</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s1/I1</td>
+</tr>
+<tr>
+<td>4.795</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s1/F</td>
+</tr>
+<tr>
+<td>5.269</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s0/I0</td>
+</tr>
+<tr>
+<td>5.786</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s0/F</td>
+</tr>
+<tr>
+<td>6.260</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>54</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/B[7]</td>
+</tr>
+<tr>
+<td>9.900</td>
+<td>3.640</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/DOUT[3]</td>
+</tr>
+<tr>
+<td>10.374</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s75/I1</td>
+</tr>
+<tr>
+<td>10.929</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s75/F</td>
+</tr>
+<tr>
+<td>11.403</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s59/I2</td>
+</tr>
+<tr>
+<td>11.856</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/n9033_s59/F</td>
+</tr>
+<tr>
+<td>12.330</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s65/I1</td>
+</tr>
+<tr>
+<td>12.885</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s65/F</td>
+</tr>
+<tr>
+<td>13.359</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s60/I0</td>
+</tr>
+<tr>
+<td>13.876</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s60/F</td>
+</tr>
+<tr>
+<td>14.350</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s56/I1</td>
+</tr>
+<tr>
+<td>14.905</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s56/F</td>
+</tr>
+<tr>
+<td>15.379</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s54/I1</td>
+</tr>
+<tr>
+<td>15.934</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/n9033_s54/F</td>
+</tr>
+<tr>
+<td>16.408</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9129_s48/I0</td>
+</tr>
+<tr>
+<td>16.925</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>6</td>
+<td>u_core/u_cpu/n9129_s48/F</td>
+</tr>
+<tr>
+<td>17.399</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/R[7]_3_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>37.397</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/R[7]_3_s1/CLK</td>
+</tr>
+<tr>
+<td>37.362</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_core/u_cpu/R[7]_3_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>37.037</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>13</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 9.697, 56.910%; route: 7.110, 41.728%; tC2Q: 0.232, 1.362%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp5</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>19.963</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>17.399</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>37.362</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_core/u_cpu/R[7]_7_s1</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_core/u_cpu/R[6]_3_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>0.000</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>0.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/R[7]_7_s1/CLK</td>
+</tr>
+<tr>
+<td>0.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>5</td>
+<td>u_core/u_cpu/R[7]_7_s1/Q</td>
+</tr>
+<tr>
+<td>1.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/I1</td>
+</tr>
+<tr>
+<td>1.621</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s20/F</td>
+</tr>
+<tr>
+<td>2.095</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/I1</td>
+</tr>
+<tr>
+<td>2.198</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s16/O</td>
+</tr>
+<tr>
+<td>2.672</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/rC_7_s13/I1</td>
+</tr>
+<tr>
+<td>2.775</td>
+<td>0.103</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/rC_7_s13/O</td>
+</tr>
+<tr>
+<td>3.249</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/I0</td>
+</tr>
+<tr>
+<td>3.766</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s2/F</td>
+</tr>
+<tr>
+<td>4.240</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s1/I1</td>
+</tr>
+<tr>
+<td>4.795</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s1/F</td>
+</tr>
+<tr>
+<td>5.269</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/alu_b_7_s0/I0</td>
+</tr>
+<tr>
+<td>5.786</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_core/u_cpu/alu_b_7_s0/F</td>
+</tr>
+<tr>
+<td>6.260</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>54</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/B[7]</td>
+</tr>
+<tr>
+<td>9.900</td>
+<td>3.640</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/u_alu/prod_31_s0/DOUT[3]</td>
+</tr>
+<tr>
+<td>10.374</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s75/I1</td>
+</tr>
+<tr>
+<td>10.929</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s75/F</td>
+</tr>
+<tr>
+<td>11.403</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s59/I2</td>
+</tr>
+<tr>
+<td>11.856</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/n9033_s59/F</td>
+</tr>
+<tr>
+<td>12.330</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s65/I1</td>
+</tr>
+<tr>
+<td>12.885</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s65/F</td>
+</tr>
+<tr>
+<td>13.359</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s60/I0</td>
+</tr>
+<tr>
+<td>13.876</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s60/F</td>
+</tr>
+<tr>
+<td>14.350</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s56/I1</td>
+</tr>
+<tr>
+<td>14.905</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s56/F</td>
+</tr>
+<tr>
+<td>15.379</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9033_s54/I1</td>
+</tr>
+<tr>
+<td>15.934</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_core/u_cpu/n9033_s54/F</td>
+</tr>
+<tr>
+<td>16.408</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/n9129_s48/I0</td>
+</tr>
+<tr>
+<td>16.925</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>6</td>
+<td>u_core/u_cpu/n9129_s48/F</td>
+</tr>
+<tr>
+<td>17.399</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_core/u_cpu/R[6]_3_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>clk</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>1</td>
+<td>clk_ibuf/I</td>
+</tr>
+<tr>
+<td>37.037</td>
+<td>0.000</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1248</td>
+<td>clk_ibuf/O</td>
+</tr>
+<tr>
+<td>37.397</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_core/u_cpu/R[6]_3_s1/CLK</td>
+</tr>
+<tr>
+<td>37.362</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_core/u_cpu/R[6]_3_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>37.037</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>13</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 9.697, 56.910%; route: 7.110, 41.728%; tC2Q: 0.232, 1.362%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+</div><!-- content -->
+</div><!-- main_wrapper -->
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+ "Device" : "GW2A-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/alu.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/framebuffer.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/ram32k.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_core.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_cpu.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/uart_rx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/uart_tx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/telemetry.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/loader.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/video.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/hdmi_phy.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/tmds_encoder.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/flight_recorder.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/key_fifo.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/font8x16.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/textbuf.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/pc_sampler.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/impl/temp/rtl_parser.result",
+ "Top" : "top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

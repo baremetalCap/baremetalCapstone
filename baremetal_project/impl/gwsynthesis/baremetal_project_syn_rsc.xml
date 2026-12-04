@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="69" Alu="53" Lut="26" Ssram="1" T_Register="1277(69)" T_Alu="446(53)" T_Lut="4071(26)" T_MULT18X18="1(0)" T_Bsram="44(0)" T_Ssram="11(1)">
+ <SubModule name="u_phy"/>
+ <SubModule name="u_vid" Register="41" Alu="38" Lut="77" T_Register="41(41)" T_Alu="38(38)" T_Lut="955(77)">
+  <SubModule name="u_font" Lut="878" T_Lut="878(878)"/>
+ </SubModule>
+ <SubModule name="u_eb" Register="13" Alu="20" Lut="37" T_Register="13(13)" T_Alu="20(20)" T_Lut="37(37)"/>
+ <SubModule name="u_eg" Register="16" Alu="24" Lut="90" T_Register="16(16)" T_Alu="24(24)" T_Lut="90(90)"/>
+ <SubModule name="u_er" Register="13" Alu="20" Lut="35" T_Register="13(13)" T_Alu="20(20)" T_Lut="35(35)"/>
+ <SubModule name="u_rx" Register="32" Lut="46" T_Register="32(32)" T_Lut="46(46)"/>
+ <SubModule name="u_tx" Register="30" Lut="95" T_Register="30(30)" T_Lut="95(95)"/>
+ <SubModule name="u_ld" Register="173" Alu="70" Lut="190" T_Register="173(173)" T_Alu="70(70)" T_Lut="190(190)"/>
+ <SubModule name="u_keys" Register="13" Alu="10" Lut="15" Ssram="2" T_Register="13(13)" T_Alu="10(10)" T_Lut="15(15)" T_Ssram="2(2)"/>
+ <SubModule name="u_core" Lut="278" T_Register="577(0)" T_Alu="179(0)" T_Lut="2250(278)" T_MULT18X18="1(0)" T_Bsram="42(0)" T_Ssram="8(0)">
+  <SubModule name="u_cpu" Register="576" Alu="147" Lut="1900" Ssram="8" T_Register="576(576)" T_Alu="179(147)" T_Lut="1956(1900)" T_MULT18X18="1(0)" T_Ssram="8(8)">
+   <SubModule name="u_alu" Alu="32" Lut="56" MULT18X18="1" T_Alu="32(32)" T_Lut="56(56)" T_MULT18X18="1(1)"/>
+  </SubModule>
+  <SubModule name="u_ram" Register="1" Lut="16" Bsram="32" T_Register="1(1)" T_Lut="16(16)" T_Bsram="32(32)"/>
+  <SubModule name="u_fb" Bsram="8" T_Bsram="8(8)"/>
+  <SubModule name="u_txt" Bsram="2" T_Bsram="2(2)"/>
+ </SubModule>
+ <SubModule name="u_tel" Register="180" Lut="200" T_Register="180(180)" T_Lut="200(200)"/>
+ <SubModule name="u_rec" Register="86" Alu="19" Lut="115" Bsram="2" T_Register="86(86)" T_Alu="19(19)" T_Lut="115(115)" T_Bsram="2(2)"/>
+ <SubModule name="u_smp" Register="34" Alu="13" Lut="17" T_Register="34(34)" T_Alu="13(13)" T_Lut="17(17)"/>
+</Module>

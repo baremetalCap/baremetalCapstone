@@ -1,0 +1,170 @@
+[
+ {
+  "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+  "InstLine" : 14,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+  "ModuleLine" : 14,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 41,
+    "InstName" : "u_phy",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/hdmi_phy.v",
+    "ModuleLine" : 11,
+    "ModuleName" : "hdmi_phy"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 51,
+    "InstName" : "u_vid",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/video.v",
+    "ModuleLine" : 20,
+    "ModuleName" : "video",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/video.v",
+      "InstLine" : 66,
+      "InstName" : "u_font",
+      "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/font8x16.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "font8x16"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 56,
+    "InstName" : "u_eb",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/tmds_encoder.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "tmds_encoder"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 57,
+    "InstName" : "u_eg",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/tmds_encoder.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "tmds_encoder"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 58,
+    "InstName" : "u_er",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/tmds_encoder.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "tmds_encoder"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 83,
+    "InstName" : "u_rx",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/uart_rx.v",
+    "ModuleLine" : 7,
+    "ModuleName" : "uart_rx"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 86,
+    "InstName" : "u_tx",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/uart_tx.v",
+    "ModuleLine" : 7,
+    "ModuleName" : "uart_tx"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 97,
+    "InstName" : "u_ld",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/loader.v",
+    "ModuleLine" : 18,
+    "ModuleName" : "loader"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 116,
+    "InstName" : "u_keys",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/key_fifo.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "key_fifo"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 134,
+    "InstName" : "u_core",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_core.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "saga16_core",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_core.v",
+      "InstLine" : 58,
+      "InstName" : "u_cpu",
+      "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_cpu.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "saga16_cpu",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_cpu.v",
+        "InstLine" : 210,
+        "InstName" : "u_alu",
+        "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/alu.v",
+        "ModuleLine" : 16,
+        "ModuleName" : "alu"
+       }
+      ]
+     },
+     {
+      "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_core.v",
+      "InstLine" : 72,
+      "InstName" : "u_ram",
+      "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/ram32k.v",
+      "ModuleLine" : 8,
+      "ModuleName" : "ram32k"
+     },
+     {
+      "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_core.v",
+      "InstLine" : 80,
+      "InstName" : "u_fb",
+      "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/framebuffer.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "framebuffer"
+     },
+     {
+      "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_core.v",
+      "InstLine" : 89,
+      "InstName" : "u_txt",
+      "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/textbuf.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "textbuf"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 150,
+    "InstName" : "u_tel",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/telemetry.v",
+    "ModuleLine" : 19,
+    "ModuleName" : "telemetry"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 161,
+    "InstName" : "u_rec",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/flight_recorder.v",
+    "ModuleLine" : 16,
+    "ModuleName" : "flight_recorder"
+   },
+   {
+    "InstFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/saga16_top.v",
+    "InstLine" : 174,
+    "InstName" : "u_smp",
+    "ModuleFile" : "C:/Users/lenovo/Desktop/capstone/baremetal_project/src/pc_sampler.v",
+    "ModuleLine" : 17,
+    "ModuleName" : "pc_sampler"
+   }
+  ]
+ }
+]

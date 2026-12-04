@@ -1,0 +1,68 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\alu.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\framebuffer.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\ram32k.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_core.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_cpu.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_top.v'
+Undeclared symbol 'smp_busy', assumed default net type 'wire'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_top.v":136)
+WARN  (EX3638) : 'smp_busy' is already implicitly declared on line 136("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_top.v":171)
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_rx.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_tx.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\telemetry.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\loader.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\video.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\hdmi_phy.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\tmds_encoder.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\flight_recorder.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\key_fifo.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\font8x16.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\textbuf.v'
+Analyzing Verilog file 'C:\Users\lenovo\Desktop\capstone\baremetal_project\src\pc_sampler.v'
+Compiling module 'top'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_top.v":14)
+Compiling module 'hdmi_phy'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\hdmi_phy.v":11)
+Compiling module 'video'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\video.v":20)
+Compiling module 'font8x16'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\font8x16.v":4)
+Compiling module 'tmds_encoder'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\tmds_encoder.v":13)
+Compiling module 'uart_rx'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_rx.v":7)
+Compiling module 'uart_tx'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_tx.v":7)
+Compiling module 'loader'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\loader.v":18)
+WARN  (EX3791) : Expression size 21 truncated to fit in target size 20("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_top.v":109)
+Compiling module 'key_fifo'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\key_fifo.v":8)
+Extracting RAM for identifier 'mem'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\key_fifo.v":17)
+Compiling module 'saga16_core(INIT_FILE="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\os.hex",VSYNC_SIM=0)'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_core.v":6)
+Compiling module 'saga16_cpu(VSYNC_SIM=0)'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_cpu.v":13)
+Extracting RAM for identifier 'shadow'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_cpu.v":150)
+Compiling module 'alu'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\alu.v":16)
+WARN  (EX3791) : Expression size 16 truncated to fit in target size 4("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_cpu.v":228)
+Compiling module 'ram32k(INIT_FILE="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\os.hex")'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\ram32k.v":8)
+Extracting RAM for identifier 'mem'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\ram32k.v":17)
+Compiling module 'framebuffer'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\framebuffer.v":10)
+Extracting RAM for identifier 'mem'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\framebuffer.v":20)
+Compiling module 'textbuf'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\textbuf.v":10)
+Extracting RAM for identifier 'mem'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\textbuf.v":20)
+Compiling module 'telemetry'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\telemetry.v":19)
+Compiling module 'flight_recorder'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\flight_recorder.v":16)
+Extracting RAM for identifier 'mem'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\flight_recorder.v":33)
+Compiling module 'pc_sampler'("C:\Users\lenovo\Desktop\capstone\baremetal_project\src\pc_sampler.v":17)
+NOTE  (EX0101) : Current top module is "top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\lenovo\Desktop\capstone\baremetal_project\impl\gwsynthesis\baremetal_project.vg" completed
+[100%] Generate report file "C:\Users\lenovo\Desktop\capstone\baremetal_project\impl\gwsynthesis\baremetal_project_syn.rpt.html" completed
+GowinSynthesis finish

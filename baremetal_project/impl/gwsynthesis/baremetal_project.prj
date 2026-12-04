@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW2A-18C" package="PBGA256" speed="8" partNumber="GW2A-LV18PG256C8/I7"/>
+    <FileList>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\alu.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\framebuffer.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\ram32k.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_core.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_cpu.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\saga16_top.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_rx.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\uart_tx.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\telemetry.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\loader.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\video.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\hdmi_phy.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\tmds_encoder.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\flight_recorder.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\key_fifo.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\font8x16.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\textbuf.v" type="verilog"/>
+        <File path="C:\Users\lenovo\Desktop\capstone\baremetal_project\src\pc_sampler.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="global_freq" value="100.000"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="C:\Users\lenovo\Desktop\capstone\baremetal_project\impl\gwsynthesis\baremetal_project.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="top_module" value="top"/>
+        <Option type="vcc" value="1.0"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>
